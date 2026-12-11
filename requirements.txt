@@ -1,0 +1,13 @@
+torch==2.14.1
+timm==1.0.31
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+albumentations
+pillow
+matplotlib
+seaborn
+tqdm
+pymupdf
